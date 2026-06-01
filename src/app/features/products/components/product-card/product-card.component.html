@@ -1,0 +1,7 @@
+<div class="product-card">
+  <div class="product-info">
+    <span>{{ product.nombre }}</span>
+    <span>${{ product.precio.toFixed(2) }}</span>
+  </div>
+  <button (click)="deleteProduct()" class="delete-button">X</button>
+</div>

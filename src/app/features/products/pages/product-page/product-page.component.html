@@ -1,0 +1,8 @@
+<div class="container">
+  <div class="left-section">
+    <app-product-list #productList></app-product-list>
+  </div>
+  <div class="right-section">
+    <app-product-form (onProductAdded)="productList.loadProducts()"></app-product-form>
+  </div>
+</div>
